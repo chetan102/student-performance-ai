@@ -2,8 +2,6 @@
 
 An AI-based student performance analysis and prediction dashboard built with **Python**, **Scikit-learn** (Decision Tree & Random Forest), **Pandas**, **Matplotlib**, **Seaborn**, and **Streamlit**.
 
-> **New to the project?** Read the **[Simple Visual Guide with Diagrams (GUIDE.md)](./GUIDE.md)** for a beginner-friendly walkthrough of what the project does and what every tab in the UI shows.
-
 ---
 
 ## Quick Start
@@ -21,6 +19,8 @@ python3 -m venv .venv
 Open **`http://localhost:8501`** in your browser. Press **`Ctrl + C`** in the terminal to stop.
 
 ---
+
+> **New to the project?** Read the **[Simple Visual Guide with Diagrams (GUIDE.md)](./GUIDE.md)** for a beginner-friendly walkthrough of what the project does and what every tab in the UI shows.
 
 ## How It Works (Code & Architecture)
 
