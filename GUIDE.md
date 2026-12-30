@@ -75,7 +75,34 @@ flowchart TB
     TOP --> TAB4["Tab 4: Live Score Predictor\nMove sliders or upload a CSV of new\nstudents to predict their scores"]
 ```
 
-- **Tab 1 — Data & Cleaning:** Proves the system automatically cleans messy school spreadsheets (removes duplicates, fills blanks, fixes typos).
-- **Tab 2 — Visual Analysis (Charts):** Shows **Correlation** (which habits go up together), **Grade Counts**, and **Trend Lines** for Study Hours and Attendance.
-- **Tab 3 — AI Accuracy & Proof:** Shows which factor matters most (**Internal Assessment = 75%**) and puts **Actual Final Score** next to **Random Forest Pred** and **Decision Tree Pred** so you can see the proof yourself.
-- **Tab 4 — Live Score Predictor:** Pick an AI model, move the 5 sliders for any student, or drag-and-drop a CSV (or click the 50-student sample checkbox) to predict scores in bulk and download the results!
+- **Top of the Page (Overview & Key Findings):**
+  - **What you see:** 4 big summary numbers (**2,000 Students**, **Average Final Score**, **Random Forest 80%**, **Decision Tree 75%**) and 4 **Key Findings** cards showing what helps students score higher (like studying 5+ hours or having 75%+ attendance).
+  - **What you can do:** Glance at these cards to immediately understand the biggest lessons from the 2,000 students before clicking any tabs.
+
+- **Tab 1 — Data & Cleaning (The Spreadsheet):**
+  - **What you see:** A report showing how many messy things were fixed (**40 duplicates removed**, **300 blank cells filled**, **5 bad numbers fixed**) and the full table of students.
+  - **What you can do:**
+    - Switch between **Cleaned Data (2,000 Students)** and **Raw Data Before Cleaning (2,040 Rows)** to see the "before and after".
+    - Filter students by **Performance Level** (*Excellent*, *Good*, *Average*, or *Needs Improvement*).
+    - Click **"View Statistical Summary"** to see the lowest, highest, and average scores.
+
+- **Tab 2 — Visual Analysis (The Picture Charts):**
+  - **What you see:** 4 easy-to-read charts instead of boring numbers:
+    1. **Correlation Chart:** Darker blue boxes on the bottom row show which habits have the strongest link to high exam scores.
+    2. **Grade Groups Chart:** Counts how many students landed in each grade group.
+    3. **Study Hours Line:** Shows scores going up as daily study hours go up.
+    4. **Attendance Line:** Shows how coming to class more often helps avoid low scores.
+  - **What you can do:** Read the short 1-line explanation under each chart to spot the patterns in seconds.
+
+- **Tab 3 — AI Accuracy & Proof (The Report Card for Our AI):**
+  - **What you see:** A side-by-side scorecard comparing **Random Forest** vs. **Decision Tree**, a **"What Matters Most?"** bar chart, an error chart, and a **"Real Proof"** table.
+  - **What you can do:**
+    - Check which AI model made fewer mistakes (**Random Forest** wins!).
+    - Look at the **Real Proof** table to compare **15 real students' Actual Final Scores** right next to what both AI models guessed.
+
+- **Tab 4 — Live Score Predictor (Try It Yourself!):**
+  - **What you see:** 5 interactive sliders on the left, a live **Prediction Result** card on the right, and a **Batch Prediction** box at the bottom.
+  - **What you can do:**
+    - **Pick an AI Model** from the dropdown (**Random Forest** or **Decision Tree**).
+    - **Move the 5 sliders** (Attendance, Previous Marks, Internal Marks, Assignments, Study Hours) to invent any student—the predicted score, grade level, and personalized **study tips** update right away!
+    - **Test many students at once:** Drag and drop a CSV file, or simply tick the **"Or test immediately with the 50 sample demo students"** checkbox to predict 50 students in 1 click and download the results as a CSV!
