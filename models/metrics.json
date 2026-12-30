@@ -1,0 +1,39 @@
+{
+  "cleaning_report": {
+    "raw_rows": 2040,
+    "clean_rows": 2000,
+    "duplicates_removed": 40,
+    "missing_before": 306,
+    "missing_imputed": 300,
+    "outliers_capped": 5
+  },
+  "train_samples": 1600,
+  "test_samples": 400,
+  "regression": {
+    "Decision Tree": {
+      "r2": 0.788,
+      "mae": 4.17,
+      "rmse": 5.18
+    },
+    "Random Forest": {
+      "r2": 0.8458,
+      "mae": 3.48,
+      "rmse": 4.42
+    }
+  },
+  "classification": {
+    "Decision Tree": {
+      "accuracy": 0.7525
+    },
+    "Random Forest": {
+      "accuracy": 0.8025
+    }
+  },
+  "feature_importance": {
+    "internal_assessment": 0.7545,
+    "assignment_marks": 0.1008,
+    "study_hours": 0.0565,
+    "previous_exam_marks": 0.0453,
+    "attendance_pct": 0.043
+  }
+}
